@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "This citation refers to the software. The manuscript is in preparation."
+title: "A global assessment of tropical cyclone risks to road transport and electricity infrastructure across human settlements"
+type: software
+authors:
+  - family-names: Guo
+    given-names: Zengjun
+    affiliation: Peking University
+version: "0.1.0"
+license: MIT
+repository-code: "https://github.com/ZengjunGuo/TC-Lifeline-Risk"
+keywords:
+  - tropical cyclones
+  - strong winds
+  - extreme rainfall
+  - road transport
+  - electricity infrastructure
+  - asset loss
+  - service disruption
+  - urban scaling
