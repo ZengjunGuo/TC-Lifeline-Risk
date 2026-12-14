@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tclifeline"
+version = "0.1.0"
+description = "Tropical cyclone risk to road transport and electricity infrastructure across human settlements"
+readme = "README.md"
+license = { file = "LICENSE" }
+authors = [{ name = "Zengjun Guo" }]
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.24"]
+
+[project.optional-dependencies]
+test = ["pytest>=7"]
+
+[tool.setuptools.packages.find]
+include = ["tclifeline*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
